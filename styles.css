@@ -1,0 +1,258 @@
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --today: #dbeafe;
+  --shadow: 0 6px 22px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: grid;
+  place-items: start center;
+  padding: 2rem 1rem;
+}
+
+.app {
+  width: 80vw;
+  display: grid;
+  gap: 1rem;
+}
+
+.logo-hero {
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 1.2rem;
+}
+
+.company-logo {
+  width: min(500px, 76vw);
+  height: auto;
+  display: block;
+}
+
+.calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.8rem 1rem;
+  box-shadow: var(--shadow);
+}
+
+.month-label {
+  margin: 0;
+  font-size: 1.55rem;
+  letter-spacing: 0.01em;
+}
+
+.nav-button {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.nav-button:hover {
+  border-color: #cbd5e1;
+  background: #f8fafc;
+}
+
+.calendar-card,
+.legend-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.weekdays,
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.weekdays {
+  border-bottom: 1px solid var(--border);
+}
+
+.weekday {
+  padding: 0.7rem 0.5rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 1.21rem;
+  font-weight: 600;
+}
+
+.day-cell {
+  min-height: 122px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 0.5rem;
+  cursor: pointer;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.day-cell:nth-child(7n) {
+  border-right: none;
+}
+
+.day-cell.outside-month {
+  background: #f8fafc;
+  color: #94a3b8;
+}
+
+.day-cell.current-week {
+  background: var(--today);
+}
+
+.day-cell.today {
+  background: var(--today);
+}
+
+.day-number {
+  font-size: 1.21rem;
+  font-weight: 700;
+}
+
+.events-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.event-chip {
+  border-radius: 999px;
+  font-size: 1.07rem;
+  line-height: 1.2;
+  padding: 0.33rem 0.55rem;
+  color: #ffffff;
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.legend-card {
+  padding: 1rem;
+}
+
+.legend-card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.tag-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag-pill {
+  border-radius: 999px;
+  padding: 0.35rem 0.65rem;
+  font-size: 1.07rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.event-dialog {
+  border: none;
+  border-radius: 14px;
+  width: min(380px, 90vw);
+  padding: 0;
+  box-shadow: var(--shadow);
+}
+
+.event-dialog::backdrop {
+  background: rgba(2, 6, 23, 0.4);
+}
+
+.event-form {
+  display: grid;
+  gap: 0.8rem;
+  padding: 1rem;
+}
+
+.event-form h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.event-form label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.84rem;
+  color: #334155;
+}
+
+.event-form input {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.55rem 0.65rem;
+  font: inherit;
+}
+
+.event-form input[type='color'] {
+  width: 100%;
+  min-height: 40px;
+  padding: 0.2rem;
+}
+
+.dialog-actions {
+  margin: 0.2rem 0 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.dialog-actions button {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+}
+
+.dialog-actions .primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.dialog-actions .ghost {
+  background: #fff;
+}
+
+@media (max-width: 700px) {
+  .day-cell {
+    min-height: 96px;
+  }
+
+  .event-chip {
+    font-size: 0.97rem;
+  }
+}
