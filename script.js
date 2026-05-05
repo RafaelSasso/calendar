@@ -16,32 +16,67 @@ const NATIONAL_HOLIDAYS_2026_TO_AUG = [
   { isoDate: '2026-04-03', title: 'Paixão de Cristo', countryCode: 'BR' },
   { isoDate: '2026-04-21', title: 'Tiradentes', countryCode: 'BR' },
   { isoDate: '2026-05-01', title: 'Dia do Trabalhador', countryCode: 'BR' },
+  { isoDate: '2026-06-04', title: 'Corpus Christi', countryCode: 'BR' },         // ← novo
+  { isoDate: '2026-09-07', title: 'Independência do Brasil', countryCode: 'BR' }, // ← novo
+  { isoDate: '2026-10-12', title: 'Nossa Senhora Aparecida', countryCode: 'BR' }, // ← novo
+  { isoDate: '2026-11-02', title: 'Finados', countryCode: 'BR' },                 // ← novo
+  { isoDate: '2026-11-15', title: 'Proclamação da República', countryCode: 'BR' },// ← novo
+  { isoDate: '2026-11-20', title: 'Consciência Negra', countryCode: 'BR' },       // ← novo
+  { isoDate: '2026-12-25', title: 'Natal', countryCode: 'BR' },                   // ← novo
 
+  // ALEMANHA
   { isoDate: '2026-01-01', title: 'Neujahr', countryCode: 'DE' },
   { isoDate: '2026-04-03', title: 'Karfreitag', countryCode: 'DE' },
   { isoDate: '2026-04-06', title: 'Ostermontag', countryCode: 'DE' },
   { isoDate: '2026-05-01', title: 'Tag der Arbeit', countryCode: 'DE' },
   { isoDate: '2026-05-14', title: 'Christi Himmelfahrt', countryCode: 'DE' },
   { isoDate: '2026-05-25', title: 'Pfingstmontag', countryCode: 'DE' },
+  { isoDate: '2026-10-03', title: 'Tag der Deutschen Einheit', countryCode: 'DE' },// ← novo
+  { isoDate: '2026-12-25', title: 'Erster Weihnachtstag', countryCode: 'DE' },    // ← novo
+  { isoDate: '2026-12-26', title: 'Zweiter Weihnachtstag', countryCode: 'DE' },   // ← novo
 
+  // ESPANHA
   { isoDate: '2026-01-01', title: 'Año Nuevo', countryCode: 'ES' },
   { isoDate: '2026-01-06', title: 'Epifanía del Señor', countryCode: 'ES' },
   { isoDate: '2026-04-03', title: 'Viernes Santo', countryCode: 'ES' },
   { isoDate: '2026-05-01', title: 'Fiesta del Trabajo', countryCode: 'ES' },
   { isoDate: '2026-08-15', title: 'Asunción de la Virgen', countryCode: 'ES' },
+  { isoDate: '2026-10-12', title: 'Fiesta Nacional de España', countryCode: 'ES' },// ← novo
+  { isoDate: '2026-11-01', title: 'Día de Todos los Santos', countryCode: 'ES' }, // ← novo
+  { isoDate: '2026-12-06', title: 'Día de la Constitución', countryCode: 'ES' },  // ← novo
+  { isoDate: '2026-12-08', title: 'Inmaculada Concepción', countryCode: 'ES' },   // ← novo
+  { isoDate: '2026-12-25', title: 'Navidad', countryCode: 'ES' },                 // ← novo
 
+  // ESTADOS UNIDOS
   { isoDate: '2026-01-01', title: "New Year's Day", countryCode: 'US' },
   { isoDate: '2026-01-19', title: 'Martin Luther King Jr. Day', countryCode: 'US' },
   { isoDate: '2026-02-16', title: "Washington's Birthday", countryCode: 'US' },
   { isoDate: '2026-05-25', title: 'Memorial Day', countryCode: 'US' },
   { isoDate: '2026-06-19', title: 'Juneteenth National Independence Day', countryCode: 'US' },
   { isoDate: '2026-07-03', title: 'Independence Day (Observed)', countryCode: 'US' },
+  { isoDate: '2026-09-07', title: 'Labor Day', countryCode: 'US' },               // ← novo
+  { isoDate: '2026-10-12', title: 'Columbus Day', countryCode: 'US' },            // ← novo
+  { isoDate: '2026-11-11', title: 'Veterans Day', countryCode: 'US' },            // ← novo
+  { isoDate: '2026-11-26', title: 'Thanksgiving Day', countryCode: 'US' },        // ← novo
+  { isoDate: '2026-12-25', title: 'Christmas Day', countryCode: 'US' },           // ← novo
 
+  // ÍNDIA
   { isoDate: '2026-01-26', title: 'Republic Day', countryCode: 'IN' },
+  { isoDate: '2026-03-04', title: 'Holi', countryCode: 'IN' },                    // ← novo
+  { isoDate: '2026-03-21', title: 'Id-ul-Fitr (Eid)', countryCode: 'IN' },        // ← novo (sujeito a lua)
+  { isoDate: '2026-03-26', title: 'Ram Navami', countryCode: 'IN' },              // ← novo
+  { isoDate: '2026-03-31', title: 'Mahavir Jayanti', countryCode: 'IN' },         // ← corrigido (era 02-Apr)
   { isoDate: '2026-04-02', title: 'Mahavir Jayanti', countryCode: 'IN' },
   { isoDate: '2026-04-03', title: 'Good Friday', countryCode: 'IN' },
   { isoDate: '2026-04-14', title: 'Dr. B. R. Ambedkar Jayanti', countryCode: 'IN' },
-  { isoDate: '2026-08-15', title: 'Independence Day', countryCode: 'IN' }
+  { isoDate: '2026-05-01', title: 'Buddha Purnima', countryCode: 'IN' },          // ← novo
+  { isoDate: '2026-05-27', title: 'Id-ul-Zuha (Bakrid)', countryCode: 'IN' },     // ← novo (sujeito a lua)
+  { isoDate: '2026-06-26', title: 'Muharram', countryCode: 'IN' },                // ← novo (sujeito a lua)
+  { isoDate: '2026-08-15', title: 'Independence Day', countryCode: 'IN' },
+  { isoDate: '2026-10-02', title: 'Gandhi Jayanti', countryCode: 'IN' },          // ← novo
+  { isoDate: '2026-10-20', title: 'Dussehra', countryCode: 'IN' },                // ← novo
+  { isoDate: '2026-11-08', title: 'Diwali', countryCode: 'IN' },                  // ← novo
+  { isoDate: '2026-11-24', title: 'Guru Nanak Jayanti', countryCode: 'IN' },      // ← novo
 ];
 
 const HOLIDAY_RANGES_2026 = [
