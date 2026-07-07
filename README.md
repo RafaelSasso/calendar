@@ -11,10 +11,16 @@ A clean monthly HTML calendar with support for event tags and color labels.
 
 ## Run
 
-Open `index.html` directly in the browser, or serve locally:
+Run the local server so the `.env` key is injected into the page:
+
+```bash
+node server.js
+```
+
+Then open the printed local URL. The server starts on `8000` and falls back to the next free port if needed.
+
+If you only want to preview the layout without holidays, you can still open `index.html` directly in the browser, or serve locally:
 
 ```bash
 python3 -m http.server 8000
 ```
-
-Then open `http://localhost:8000`.

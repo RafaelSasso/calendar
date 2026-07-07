@@ -19,12 +19,21 @@
         <div class="days-grid" id="daysGrid"></div>
       </section>
 
-      <aside class="legend-card" aria-label="Tag legend">
-        <h2>Tag Colors</h2>
-        <div id="tagLegend" class="tag-legend"></div>
-      </aside>
+      <section class="holiday-card" aria-label="Holiday list">
+        <div class="holiday-card-header">
+          <div>
+            <h2>Feriados do mês</h2>
+            <p id="holidaySummary" class="holiday-summary"></p>
+          </div>
+          <a class="source-link" href="https://date.nager.at/" target="_blank" rel="noreferrer">
+            date.nager.at
+          </a>
+        </div>
+        <ul id="holidayList" class="holiday-list"></ul>
+      </section>
     </main>
 
+    <script src="/env.js"></script>
     <dialog id="eventDialog" class="event-dialog">
       <form id="eventForm" method="dialog" class="event-form">
         <h3 id="dialogTitle">Add Event</h3>
@@ -58,6 +67,6 @@
       </form>
     </dialog>
 
-    <script src="script.js"></script>
+    <script type="module" src="script.js"></script>
   </body>
 </html>
